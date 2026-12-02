@@ -3,7 +3,7 @@ class WiimmsIsoTools < Formula
   homepage "https://github.com/travisreed-dfw/wiimms-iso-tools"
   url "https://github.com/travisreed-dfw/wiimms-iso-tools/archive/refs/tags/v3.06-fork.3.tar.gz"
   version "3.06-fork.3"
-  sha256 "0b7a59cc1abf22737cc096b868b4224e9302643b7d13efe98fe69c8d19e7b397"
+  sha256 "2978c1820893e7bde22cb7fcc9b84215c59fe0375497d64017dccc6a4d0ff5f5"
   license "GPL-2.0-or-later"
   head "https://github.com/travisreed-dfw/wiimms-iso-tools.git", branch: "master"
 
