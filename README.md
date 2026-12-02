@@ -10,5 +10,10 @@ Formulae for [Homebrew](https://brew.sh/).
 brew install travisreed-dfw/tap/wiimms-iso-tools
 ```
 
-Or `brew tap travisreed-dfw/tap` once and then `brew install wiimms-iso-tools`.
-Homebrew builds the tools from source, which takes about a minute.
+Use the full name as shown: recent versions of Homebrew refuse the short
+`brew install wiimms-iso-tools` for a tap that is only added with `brew tap`,
+unless you also run `brew trust travisreed-dfw/tap`. After the install, the
+short name works for `brew upgrade`, `brew info` and `brew uninstall`.
+
+Homebrew builds the tools from source, which takes less than a minute and
+needs only the Xcode command line tools.
