@@ -2,6 +2,7 @@ class WiimmsIsoTools < Formula
   desc "Manage Wii and GameCube disc images: ISO, WBFS, WDF, WIA, RVZ, CISO, GCZ"
   homepage "https://github.com/travisreed-dfw/wiimms-iso-tools"
   url "https://github.com/travisreed-dfw/wiimms-iso-tools/archive/refs/tags/v3.06-fork.2.tar.gz"
+  version "3.06-fork.2"
   sha256 "642d6bd7d3764db86e60ce9f25cf855785da65145bb889ba931805a943cb4df6"
   license "GPL-2.0-or-later"
   head "https://github.com/travisreed-dfw/wiimms-iso-tools.git", branch: "master"
